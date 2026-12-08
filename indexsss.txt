@@ -1,0 +1,1 @@
+﻿{"warningText": "接口免费，切勿付费。","warningText": "测试安装24hr后请䣃载","urls":[  {"name": "SSS1","url":"https://gh-proxy.com/https://raw.githubusercontent.com/shenjh2023/2024tv/refs/heads/main/S2672.txt"},  {"name": "SSS2","url":"https://445569.pages.dev/https://raw.githubusercontent.com/wliqi495-create/jaychou123/refs/heads/main/yingshi/test1.json"}                     ]}
