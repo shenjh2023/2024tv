@@ -7,14 +7,14 @@
   "sites": [
     {
       "key": "豆瓣2",
-      "name": "仅测试，安装24hr后请卸载！",
+      "name": "勿传播，仅测试安装，24hr后请卸载！",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0
     },
     {
       "key": "豆瓣1",
-      "name": "📢SSS线路-需电信网络📢",
+      "name": "📢需电信网络📢",
       "type": 3,
       "api": "csp_Notice",
       "searchable": 1,
