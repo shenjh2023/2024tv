@@ -22,17 +22,8 @@
       "ext": "https://aaa.v.nxog.top/m/公告?b=如果失效等候更新或者在线更新本地包防失效"
     },
 
-{ "key": "吃瓜", 
-"name": "🍉57吃瓜网",
- "type": 3, 
-"api": "https://pan.szfx.top/down.php/9e279c961bceb59a7999404388ffa748.py" ,
-"searchable": 1,
- "quickSearch": 1,
-"filterable": 0
-},
 
-
-  {
+     {
       "key": "新极品资源站",
       "name": "新极品资源站",
       "type": 1,
@@ -41,6 +32,7 @@
       "quickSearch": 1,
       "filterable": 0
     },
+   
     {
       "key": "JKUN资源站",
       "name": "JKUN资源站",
@@ -59,15 +51,7 @@
       "quickSearch": 1,
       "filterable": 0
     },
-    {
-      "key": "樱花资源站",
-      "name": "樱花资源站",
-      "type": 1,
-      "api": "https://267proxy.13051305.xyz/https://m3u8.apiyhzy.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
+   
     {
       "key": "精品X资源站",
       "name": "精品X资源站",
@@ -95,16 +79,7 @@
       "quickSearch": 1,
       "filterable": 0
     },
-    {
-      "key": "黑料资源站",
-      "name": "黑料资源站",
-      "type": 1,
-      "api": "https://267proxy.13051305.xyz/https://heiliaozyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-   
+  
     {
       "key": "155资源站",
       "name": "155资源站",
@@ -123,7 +98,7 @@
       "quickSearch": 1,
       "filterable": 0
     },
-
+  
     {
       "key": "乐播资源站",
       "name": "乐播资源站",
@@ -296,14 +271,33 @@
       "filterable": 0
     },
     {
-      "key": "如意资源站",
-      "name": "如意资源站",
+      "key": "ok资源站",
+      "name": "ok资源站",
       "type": 1,
-      "api": "https://267proxy.13051305.xyz/https://api.ryzy.com/api.php/provide/vod",
+      "api": "https://267proxy.13051305.xyz/https://api.okzy.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
+    {
+      "key": "u酷资源站",
+      "name": "u酷资源站",
+      "type": 1,
+      "api": "https://267proxy.13051305.xyz/https://api.ukuzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "优质资源站",
+      "name": "优质资源站",
+      "type": 1,
+      "api": "https://267proxy.13051305.xyz/https://api.yzzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    
     {
       "key": "搜av资源站",
       "name": "搜av资源站",
@@ -369,6 +363,8 @@
     },
 
 
+
+
   {
       "key": "非凡",
       "name": "🔞非凡",
@@ -380,34 +376,7 @@
         "伦理片"
       ]
     },
-    {
-      "key": "csp_XYQHiker_airav",
-      "name": "🔞AirAV",
-      "type": 3,
-      "api": "csp_XYQHiker",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "ext": "https://ghproxy.net/https://raw.githubusercontent.com/wanganni/yinshiyuan/main/tv/XYQHiker/airav.json",
-      "style": {
-        "type": "rect",
-        "ratio": 1.6
-      }
-    },
-    {
-      "key": "csp_XYQHiker_xtoons",
-      "name": "🔞Xtoons动漫",
-      "type": 3,
-      "api": "csp_XYQHiker",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "ext": "https://ghproxy.net/https://raw.githubusercontent.com/wanganni/yinshiyuan/main/tv/XYQHiker/xtoons.json",
-      "style": {
-        "type": "rect",
-        "ratio": 1.6
-      }
-    },
+   
     {
       "key": "大地采集",
       "name": "🔞大地",
@@ -417,8 +386,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
-    },
-   
+    },   
     {
       "key": "火速",
       "name": "🔞火速",
@@ -431,15 +399,7 @@
       "type": 1,
       "api": "https://267proxy.13051305.xyz/https://api.heiapi.cc/api.php/provide/vod/?ac=list"
     },
-    {
-      "key": "91av",
-      "name": "🔞91AV",
-      "type": 1,
-      "api": "https://267proxy.13051305.xyz/https://91av.cyou/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1
-    },
-    {
+     {
       "key": "bhzy",
       "name": "🔞百花",
       "type": 1,
@@ -455,10 +415,7 @@
 
 
 
-
- 
-
-     {
+   {
       "key": "暴风资源站",
       "name": "暴风资源站",
       "type": 1,
@@ -647,16 +604,16 @@
       "quickSearch": 1,
       "filterable": 0
     },
-    {
-      "key": "百度云资源站",
-      "name": "百度云资源站",
+  {
+      "key": "黑料资源站",
+      "name": "黑料资源站",
       "type": 1,
-      "api": "https://267proxy.13051305.xyz/https://api.apibdzy.com/api.php/provide/vod",
+      "api": "https://267proxy.13051305.xyz/https://heiliaozyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
- {
+    {
       "key": "光速资源站",
       "name": "光速资源站",
       "type": 1,
@@ -679,6 +636,114 @@
       "name": "豆瓣资源站",
       "type": 1,
       "api": "https://267proxy.13051305.xyz/https://dbzy.tv/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+  {
+      "key": "百花资源站",
+      "name": "百花资源站",
+      "type": 1,
+      "api": "https://267proxy.13051305.xyz/https://bhziyuan.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "百度云资源站",
+      "name": "百度云资源站",
+      "type": 1,
+      "api": "https://267proxy.13051305.xyz/https://api.apibdzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+ {
+      "key": "樱花资源站",
+      "name": "樱花资源站",
+      "type": 1,
+      "api": "https://267proxy.13051305.xyz/https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+{
+      "key": "如意资源站",
+      "name": "如意资源站",
+      "type": 1,
+      "api": "https://267proxy.13051305.xyz/https://api.ryzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "快车资源站",
+      "name": "快车资源站",
+      "type": 1,
+      "api": "https://267proxy.13051305.xyz/https://api.kczy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "新浪资源站",
+      "name": "新浪资源站",
+      "type": 1,
+      "api": "https://267proxy.13051305.xyz/https://api.xlzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "淘片资源站",
+      "name": "淘片资源站",
+      "type": 1,
+      "api": "https://267proxy.13051305.xyz/https://api.tpzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "电影天堂资源站",
+      "name": "电影天堂资源站",
+      "type": 1,
+      "api": "https://267proxy.13051305.xyz/https://api.dyttzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "量子资源站",
+      "name": "量子资源站",
+      "type": 1,
+      "api": "https://267proxy.13051305.xyz/https://api.lzizy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "闪电资源",
+      "name": "闪电资源",
+      "type": 1,
+      "api": "https://267proxy.13051305.xyz/https://api.sdzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "雅集资源站",
+      "name": "雅集资源站",
+      "type": 1,
+      "api": "https://267proxy.13051305.xyz/https://api.yjzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "ck资源站",
+      "name": "ck资源站",
+      "type": 1,
+      "api": "https://267proxy.13051305.xyz/https://api.ckzy.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
