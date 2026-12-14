@@ -7,7 +7,7 @@
   "sites": [
     {
       "key": "豆瓣2",
-      "name": "勿传播，仅测试安装，24hr后请卸载！",
+      "name": "📢勿传播，仅测试安装，试用后请卸载！📢",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0
