@@ -6,7 +6,7 @@
   "sites": [
     {
       "key": "豆瓣2",
-      "name": "📢如果失效等候更新或者在线更新本地包防失效",
+      "name": "📢267影院仅测试，安装24hr后请卸载！",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0
@@ -40,6 +40,78 @@
         "ratio": 1.597
       }
     },
+
+{
+      "key": "河豚4K",
+      "name": "🥇267河豚4K",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/shenjh2023/2024tv/refs/heads/main/py/河豚4K.py",
+      "searchable": 1
+    },
+
+{
+      "key": "茶杯狐",
+      "name": "🥇267茶杯狐",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/shenjh2023/2024tv/refs/heads/main/py/茶杯狐.py",
+      "searchable": 1
+    },
+
+{
+      "key": "初见影视",
+      "name": "🥇267初见影视",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/shenjh2023/2024tv/refs/heads/main/py/初见影视.py",
+      "searchable": 1
+    },
+{
+      "key": "小鸡看看",
+      "name": "🥇267小鸡看看",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/shenjh2023/2024tv/refs/heads/main/py/小鸡看看.py",
+      "searchable": 1
+    },
+
+{
+      "key": "看看鸭",
+      "name": "🥇267看看鸭",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/shenjh2023/2024tv/refs/heads/main/py/看看鸭.py",
+      "searchable": 1
+    },    
+ {
+      "key": "初忆聚合",
+      "name": "🥇267初忆聚合",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/shenjh2023/2024tv/refs/heads/main/py/初忆聚合.py",
+      "searchable": 1
+    },
+{
+      "key": "聚多多",
+      "name": "🥇267聚多多",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/shenjh2023/2024tv/refs/heads/main/py/聚多多.py",
+      "searchable": 1
+    },
+  
+
+    {
+      "key": "红果短剧",
+      "name": "🥇267红果短剧",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/shenjh2023/2024tv/refs/heads/main/py/红果短剧.py",
+      "searchable": 1
+    },
+{
+      "key": "喜马拉雅",
+      "name": "🥇267喜马拉雅",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/shenjh2023/2024tv/refs/heads/main/py/喜马拉雅.py",
+      "searchable": 1
+    },
+
+
+
     {
       "key": "csp_wogg1",
       "name": "🐲玩歌｜4K弹幕",
@@ -104,6 +176,8 @@
         ]
       }
     },
+
+
     {
       "key": "热播影视",
       "name": "💡热播｜影视",
@@ -1505,24 +1579,107 @@
       }
     }
   ],
+
   "lives": [
     {
-      "name": "如果失效等候更新或者在线更新本地包防失效",
+      "name": "zb1",
       "type": 0,
-      "url": "https://aaa.v.nxog.top/m/tv/?ou=33f",
-      "epg": "http://cdn.1678520.xyz/epg/?ch={name}&date={date}",
-      "logo": "./img/{name}.png",
+      "url": "https://3527.kstore.space/ZB1.txt",
+      "ua": "okhttp/3",
       "playerType": 2,
-      "timeout": 10
-    },
+      "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    },   
+      
     {
-      "name": "冰茶",
+      "name": "267咪咕",
       "type": 0,
+      "url": "https://267mgdirect.13051305.xyz/",
+      "ua": "okhttp/3",
       "playerType": 2,
-      "url": "https://bc.188766.xyz/?ip=&json=true",
-      "ua": "bingcha/1.1(mianfeifenxiang)"
-    }
-  ],
+      "epg": "https://iptv-sources-1b1.pages.dev/epg/51zmt/{date}/{name}.json",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    },   
+    
+    {
+      "name": "267部署1",
+      "type": 0,
+      "url": "http://267rederect.13051305.xyz/",
+      "ua": "okhttp/3",
+      "playerType": 2,
+      "epg": "https://iptv-sources-1b1.pages.dev/epg/51zmt/{date}/{name}.json",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    },   
+ {
+      "name": "267YSP",
+      "type": 0,
+      "url": "https://267zb.13051305.xyz/txt",
+      "ua": "okhttp/3",
+      "playerType": 2,
+      "epg": "https://iptv-sources-1b1.pages.dev/epg/51zmt/{date}/{name}.json",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    },   
+
+    {
+            "name": "267涛TV",
+            "type": 0,
+            "url": "http://267transfer.13051305.xyz",
+            "epg": "http://cdn.1678520.xyz/epg/?ch={name}&date={date}",
+            "logo": "https://live.fanmingming.cn/tv/{name}.png",
+            "playerType": 2,
+            "timeout": 10
+        },
+  {
+            "name": "易发",
+            "type": 0,
+            "url": "https://gh-proxy.org//https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+            "epg": "http://cdn.1678520.xyz/epg/?ch={name}&date={date}",
+            "logo": "https://live.fanmingming.cn/tv/{name}.png",
+            "playerType": 2,
+            "timeout": 10
+        },
+
+          {
+            "name": "裤佬直播",
+            "type": 0,
+            "url": "https://kultvall.13051305.xyz",
+            "epg": "http://cdn.1678520.xyz/epg/?ch={name}&date={date}",
+            "logo": "https://live.fanmingming.cn/tv/{name}.png",
+            "playerType": 2,
+            "timeout": 10
+        },
+  {
+            "name": "裤佬体育",
+            "type": 0,
+            "url": "https://kultvsport.13051305.xyz",
+            "epg": "http://cdn.1678520.xyz/epg/?ch={name}&date={date}",
+            "logo": "https://live.fanmingming.cn/tv/{name}.png",
+            "playerType": 2,
+            "timeout": 10
+        },
+               
+ {
+            "name": "风云港台",
+            "type": 0,
+            "url": "http://iptv.4666888.xyz/FYTV.txt",
+            "epg": "http://cdn.1678520.xyz/epg/?ch={name}&date={date}",
+            "logo": "https://live.fanmingming.cn/tv/{name}.png",
+            "playerType": 2,
+            "timeout": 10
+        },
+
+  {
+            "name": "jackTV需翻",
+            "type": 0,
+            "url": "https://php.946985.filegear-sg.me/jackTV.m3u",
+            "epg": "http://cdn.1678520.xyz/epg/?ch={name}&date={date}",
+            "logo": "https://live.fanmingming.cn/tv/{name}.png",
+            "playerType": 2,
+            "timeout": 10
+        } 
+    ],
+
+
   "ijk": [
     {
       "group": "软解码",
