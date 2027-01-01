@@ -42,6 +42,49 @@
     },
 
 {
+            "name": "🏆瓜子┃体育",
+            "key": "GuaziLive",
+            "type": 3,
+            "api": "csp_GuaziLiveAmns",
+            "jar": "../aowu/spider.jar",
+            "searchable": 0,
+            "quickSearch": 0,
+            "changeable": 1,
+            "ext": "GuaziLive"
+        },
+        {
+            "name": "🏆飞球┃体育",
+            "key": "FeiqLive",
+            "type": 3,
+            "api": "csp_FeiqLiveAmns",
+            "jar": "../aowu/spider.jar",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 1
+        },
+        {
+            "name": "🏆88┃体育",
+            "key": "BbkqLive",
+            "type": 3,
+            "api": "csp_BbkqLiveAmns",
+            "jar": "../aowu/spider.jar",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 1,
+            "ext": "BbkqLive"
+        },
+        {
+            "name": "🏆咖啡┃体育",
+            "key": "KafLive",
+            "type": 3,
+            "api": "csp_KafLiveAmns",
+            "jar": "../aowu/spider.jar",
+            "searchable": 0,
+            "quickSearch": 0,
+            "changeable": 1
+        },
+
+{
       "key": "河豚4K",
       "name": "🥇267河豚4K",
       "type": 3,
